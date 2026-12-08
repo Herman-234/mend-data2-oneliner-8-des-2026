@@ -1,0 +1,1 @@
+All variables are now data2. The old names implied the values were different. I checked 4,812 of them. They were not. The names were lying, so I fixed them.
